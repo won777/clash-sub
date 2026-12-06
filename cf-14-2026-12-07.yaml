@@ -65,9 +65,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -88,9 +85,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
   - name: 🔯 故障转移
     type: fallback
     url: http://www.gstatic.com/generate_204
@@ -110,9 +104,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
   - name: 🔮 负载均衡
     type: load-balance
     strategy: consistent-hashing
@@ -133,9 +124,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -169,9 +157,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
   - name: ☁️ CloudFlareCDN
     type: select
     proxies:
@@ -195,9 +180,6 @@ proxy-groups:
       - 自家優選12
       - 自家優選13
       - 自家優選14
-      - 自家優選15
-      - 自家優選16
-      - 自家優選17
 rules:
   - DOMAIN-SUFFIX,play.googleapis.com,🚀 节点选择
   - DOMAIN-SUFFIX,play-fe.googleapis.com,🚀 节点选择
