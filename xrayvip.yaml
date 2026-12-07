@@ -205,18 +205,6 @@ proxies:
     reality-opts:
       public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
       short-id: "e572b6579ea525d4"
-  - name: "NE【高速节点：https://vip.a3f.xyz】22"
-    type: vless
-    server: "196.196.148.85"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "5d0319t.nl7.h1clayd.click"
-    reality-opts:
-      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
-      short-id: "361d0dd59c70516f"
   - name: "JP【高速节点：https://vip.a3f.xyz】23"
     type: ss
     server: "a.xstupid.com"
@@ -383,7 +371,6 @@ proxy-groups:
       - "DE【高速节点：https://vip.a3f.xyz】19"
       - "US【高速节点：https://vip.a3f.xyz】20"
       - "NL【高速节点：https://vip.a3f.xyz】21"
-      - "NE【高速节点：https://vip.a3f.xyz】22"
       - "JP【高速节点：https://vip.a3f.xyz】23"
       - "US【高速节点：https://vip.a3f.xyz】24"
       - "NL【高速节点：https://vip.a3f.xyz】25"
@@ -422,7 +409,6 @@ proxy-groups:
       - "DE【高速节点：https://vip.a3f.xyz】19"
       - "US【高速节点：https://vip.a3f.xyz】20"
       - "NL【高速节点：https://vip.a3f.xyz】21"
-      - "NE【高速节点：https://vip.a3f.xyz】22"
       - "JP【高速节点：https://vip.a3f.xyz】23"
       - "US【高速节点：https://vip.a3f.xyz】24"
       - "NL【高速节点：https://vip.a3f.xyz】25"
