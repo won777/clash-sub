@@ -6,13 +6,6 @@ log-level: info
 external-controller: '127.0.0.1:9090'
 
 proxies:
-  - name: "节点日期：2026-12-04"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "IT【高速节点：https://vip.a3f.xyz】1"
     type: ss
     server: "202.50.253.27"
@@ -369,7 +362,6 @@ proxy-groups:
     proxies:
       - "♻️ 自动选择"
       - "🎯 直连模式"
-      - "节点日期：2026-12-04"
       - "IT【高速节点：https://vip.a3f.xyz】1"
       - "IT【高速节点：https://vip.a3f.xyz】2"
       - "IT【高速节点：https://vip.a3f.xyz】3"
@@ -409,7 +401,6 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "节点日期：2026-12-04"
       - "IT【高速节点：https://vip.a3f.xyz】1"
       - "IT【高速节点：https://vip.a3f.xyz】2"
       - "IT【高速节点：https://vip.a3f.xyz】3"
