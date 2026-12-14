@@ -19,47 +19,19 @@ proxies:
     public-key: 3IDwmgxWxw3Nj2L25D6ktERdayOjaGfQovIsMmTV4iY
     short-id: fc8601f95711bc2d
   client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·455c
+- name: OR·DE Nuremberg·V·f4e6
   type: vless
-  server: 62.83.180.165
+  server: 62.83.159.64
   port: 443
-  uuid: 648e2192-301c-4a9b-8cef-e3b279e42fce
+  uuid: 149783a6-f2c5-4f4c-931b-a7ba45c6995d
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   reality-opts:
-    public-key: mI82gpth2Q-kpqEuCGSei4qCZEjHlfnGvCquJSC5h2A
-    short-id: af19915b1000ae64
-  client-fingerprint: chrome
-- name: OR·FI Helsinki·V·46c0
-  type: vless
-  server: 2.29.218.48
-  port: 443
-  uuid: 414427b1-35df-4167-b044-9d77a36dd99b
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: bIZLBeXEWb85-_UZIHBP64KW74IImSxfxiUEVLgP3Ag
-    short-id: 389280ac9ab9b128
-  client-fingerprint: chrome
-- name: OR·FI Helsinki·V·6d51
-  type: vless
-  server: 2.29.113.205
-  port: 443
-  uuid: bdb92d1f-0519-43c8-a7a9-0b5f6bd8becd
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: NtfgmEL0JW4XAiPiKi1RjF6zLFy3ZrnmMjB8rrBIvEY
-    short-id: e6ddf51ea9aa4195
+    public-key: Htam7DJR1x89qeR81TluGukFgWTeQ6fuoFPjYmWfKHw
+    short-id: a828563500b438d7
   client-fingerprint: chrome
 - name: OR·DE Falkenstein/Vogtl.·V·7f41
   type: vless
@@ -75,131 +47,19 @@ proxies:
     public-key: -gxzg1Ara2Yd463YONyVw2DYyLN3MYM34_TL_oa9r20
     short-id: 417b205d136359c3
   client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·f4e6
+- name: OR·FI Helsinki·V·6d51
   type: vless
-  server: 62.83.159.64
+  server: 2.29.113.205
   port: 443
-  uuid: 149783a6-f2c5-4f4c-931b-a7ba45c6995d
+  uuid: bdb92d1f-0519-43c8-a7a9-0b5f6bd8becd
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   reality-opts:
-    public-key: Htam7DJR1x89qeR81TluGukFgWTeQ6fuoFPjYmWfKHw
-    short-id: a828563500b438d7
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·cc8c
-  type: vless
-  server: 62.83.88.110
-  port: 443
-  uuid: 7b5e9cc7-d080-432f-838b-22e37679e78b
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: p1kMB4v3-7NcXtMXiaok1Gxp7ks3-IUf032uYCiQ-2g
-    short-id: 9d93c8e56c9563c7
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·abf1
-  type: vless
-  server: 62.83.76.104
-  port: 443
-  uuid: 29867e0c-b6d5-446f-affb-3ee8b1e2c517
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: RHRoeVnrBABDwIbl4gvLzYPBCoyAi-o8akdwaTvAyl8
-    short-id: 12a07bc3eb1dcf76
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·b198
-  type: vless
-  server: 62.83.157.99
-  port: 443
-  uuid: 21cc8221-f3b3-4043-a865-916415572a12
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: JEmlZnttvpFe-C-M8jSwQ8FHTiuRMVusqV18xpFz6h0
-    short-id: d2caef558dd95ed4
-  client-fingerprint: chrome
-- name: OR·BG Sofia·V·a3a5
-  type: vless
-  server: 143.246.43.153
-  port: 443
-  uuid: 790a71e5-b8ed-457e-bce8-446b7991952e
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: lxT1-wuOx9vY2TC2fsNdFZwLhx8VU9x6-K1OLtAqryg
-    short-id: 897e372f30fd0cf4
-  client-fingerprint: chrome
-- name: OR·KR Incheon·V·2f4c
-  type: vless
-  server: 54.117.14.211
-  port: 443
-  uuid: f4d370a9-8b50-4cbc-adbd-07f5b0f9e9e5
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: zmOpVpNj8Hse4RMo17zB2IJ0mvxGwnam04hKFl_unlc
-    short-id: 364abe7a90b45057
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·2071
-  type: vless
-  server: 88.198.149.218
-  port: 443
-  uuid: ff9309c8-a6cd-47bb-9420-ed8d6ec08a42
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: KJvkos0Pq-W8fvWQW7Q3hyvFw8usRkzwkSqJLyRXXVo
-    short-id: 657ffe853b340b86
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·6b12
-  type: vless
-  server: 62.83.81.80
-  port: 443
-  uuid: be13b394-6e8b-49a6-8c7e-a608fe516b93
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: GkoZIQ0f525MEirZadyhkalh4u12-RkXn5sIHbX3UCM
-    short-id: a53e0e9e2bf1381e
-  client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·4423
-  type: vless
-  server: 152.89.106.80
-  port: 443
-  uuid: 1383e4bf-ead9-463c-94dd-1710caaa126a
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: 2YNjSMHJzC1zYdg9jYYxaWVCfbJh16nFPM_4vgt9pks
-    short-id: e420d0170e3894ab
+    public-key: NtfgmEL0JW4XAiPiKi1RjF6zLFy3ZrnmMjB8rrBIvEY
+    short-id: e6ddf51ea9aa4195
   client-fingerprint: chrome
 - name: OR·DE Nuremberg·V·6cba
   type: vless
@@ -215,6 +75,90 @@ proxies:
     public-key: 7TzVBDrkCYFng0ZvH-f3H8yZ7c2aDjNVFIvaOHPMphA
     short-id: 2475ee2254a26ec1
   client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·d33d
+  type: vless
+  server: 62.83.95.178
+  port: 443
+  uuid: 886c054f-2712-41ef-8c61-99019db89a15
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Fq5iVlB_w_GKIwQkpPF13OXKpi9i2AyTJ-32KcisXkw
+    short-id: 91806eb499c09bf6
+  client-fingerprint: chrome
+- name: OR·FI Helsinki·V·46c0
+  type: vless
+  server: 2.29.218.48
+  port: 443
+  uuid: 414427b1-35df-4167-b044-9d77a36dd99b
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: bIZLBeXEWb85-_UZIHBP64KW74IImSxfxiUEVLgP3Ag
+    short-id: 389280ac9ab9b128
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·abf1
+  type: vless
+  server: 62.83.76.104
+  port: 443
+  uuid: 29867e0c-b6d5-446f-affb-3ee8b1e2c517
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: RHRoeVnrBABDwIbl4gvLzYPBCoyAi-o8akdwaTvAyl8
+    short-id: 12a07bc3eb1dcf76
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·cc8c
+  type: vless
+  server: 62.83.88.110
+  port: 443
+  uuid: 7b5e9cc7-d080-432f-838b-22e37679e78b
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: p1kMB4v3-7NcXtMXiaok1Gxp7ks3-IUf032uYCiQ-2g
+    short-id: 9d93c8e56c9563c7
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·2071
+  type: vless
+  server: 88.198.149.218
+  port: 443
+  uuid: ff9309c8-a6cd-47bb-9420-ed8d6ec08a42
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: KJvkos0Pq-W8fvWQW7Q3hyvFw8usRkzwkSqJLyRXXVo
+    short-id: 657ffe853b340b86
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·455c
+  type: vless
+  server: 62.83.180.165
+  port: 443
+  uuid: 648e2192-301c-4a9b-8cef-e3b279e42fce
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: mI82gpth2Q-kpqEuCGSei4qCZEjHlfnGvCquJSC5h2A
+    short-id: af19915b1000ae64
+  client-fingerprint: chrome
 - name: OR·DE Nuremberg·V·c846
   type: vless
   server: 188.245.27.90
@@ -229,33 +173,33 @@ proxies:
     public-key: imydP6vrcOwGrOhk_VQGwmLPSYRoJMzNcZoqlIIVGGo
     short-id: 309f416e07c6773e
   client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·1e40
+- name: OR·DE Nuremberg·V·4423
   type: vless
-  server: 2.28.194.230
+  server: 152.89.106.80
   port: 443
-  uuid: 9a0c060c-1245-496e-9c20-b8e19e1d6b91
+  uuid: 1383e4bf-ead9-463c-94dd-1710caaa126a
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   reality-opts:
-    public-key: hlnVcORTy6XtDEDEFFQAo-yvjGpmgt3uTMOFUqTf-XQ
-    short-id: dfa79518390d5d13
+    public-key: 2YNjSMHJzC1zYdg9jYYxaWVCfbJh16nFPM_4vgt9pks
+    short-id: e420d0170e3894ab
   client-fingerprint: chrome
-- name: OR·DE Nuremberg·V·d33d
+- name: OR·BG Sofia·V·a3a5
   type: vless
-  server: 62.83.95.178
+  server: 143.246.43.153
   port: 443
-  uuid: 886c054f-2712-41ef-8c61-99019db89a15
+  uuid: 790a71e5-b8ed-457e-bce8-446b7991952e
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   reality-opts:
-    public-key: Fq5iVlB_w_GKIwQkpPF13OXKpi9i2AyTJ-32KcisXkw
-    short-id: 91806eb499c09bf6
+    public-key: lxT1-wuOx9vY2TC2fsNdFZwLhx8VU9x6-K1OLtAqryg
+    short-id: 897e372f30fd0cf4
   client-fingerprint: chrome
 - name: OR·AU Sydney·V·7586
   type: vless
@@ -271,44 +215,100 @@ proxies:
     public-key: RHMGXx10HbkbDfjnzhG_6YXdFwJVnTUKgcxgQ-C22VE
     short-id: db2b8237b3077535
   client-fingerprint: chrome
-- name: OR·JP Tokyo·V·3d24
+- name: OR·DE Nuremberg·V·1e40
   type: vless
-  server: 13.196.120.83
+  server: 2.28.194.230
   port: 443
-  uuid: a1a8f082-db49-41ab-9192-b62970df7e34
+  uuid: 9a0c060c-1245-496e-9c20-b8e19e1d6b91
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   reality-opts:
-    public-key: _dt3jSLejkrL6OsbQfkzR-sFqAkHLpSAstldJnxftDY
-    short-id: 0e4eeac281e9f033
+    public-key: hlnVcORTy6XtDEDEFFQAo-yvjGpmgt3uTMOFUqTf-XQ
+    short-id: dfa79518390d5d13
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·6b12
+  type: vless
+  server: 62.83.81.80
+  port: 443
+  uuid: be13b394-6e8b-49a6-8c7e-a608fe516b93
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: GkoZIQ0f525MEirZadyhkalh4u12-RkXn5sIHbX3UCM
+    short-id: a53e0e9e2bf1381e
+  client-fingerprint: chrome
+- name: OR·DE Nuremberg·V·b198
+  type: vless
+  server: 62.83.157.99
+  port: 443
+  uuid: 21cc8221-f3b3-4043-a865-916415572a12
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: JEmlZnttvpFe-C-M8jSwQ8FHTiuRMVusqV18xpFz6h0
+    short-id: d2caef558dd95ed4
+  client-fingerprint: chrome
+- name: OR·US Secaucus·V·40a4
+  type: vless
+  server: 66.154.112.169
+  port: 443
+  uuid: 283a8c7c-3f6c-48f2-9cd6-df99c20e9f7e
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: uxfNDd8vmK3WWJGVfVELr7EgyDy1s8Kiu5espcTuyzg
+    short-id: d231a1b5875eefb0
+  client-fingerprint: chrome
+- name: OR·KR Incheon·V·2f4c
+  type: vless
+  server: 54.117.14.211
+  port: 443
+  uuid: f4d370a9-8b50-4cbc-adbd-07f5b0f9e9e5
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: zmOpVpNj8Hse4RMo17zB2IJ0mvxGwnam04hKFl_unlc
+    short-id: 364abe7a90b45057
   client-fingerprint: chrome
 proxy-groups:
 - name: 手動選擇
   type: select
   proxies: &id001
   - OR·DE Nuremberg·V·ee33
-  - OR·DE Nuremberg·V·455c
-  - OR·FI Helsinki·V·46c0
-  - OR·FI Helsinki·V·6d51
-  - OR·DE Falkenstein/Vogtl.·V·7f41
   - OR·DE Nuremberg·V·f4e6
-  - OR·DE Nuremberg·V·cc8c
-  - OR·DE Nuremberg·V·abf1
-  - OR·DE Nuremberg·V·b198
-  - OR·BG Sofia·V·a3a5
-  - OR·KR Incheon·V·2f4c
-  - OR·DE Nuremberg·V·2071
-  - OR·DE Nuremberg·V·6b12
-  - OR·DE Nuremberg·V·4423
+  - OR·DE Falkenstein/Vogtl.·V·7f41
+  - OR·FI Helsinki·V·6d51
   - OR·DE Nuremberg·V·6cba
-  - OR·DE Nuremberg·V·c846
-  - OR·DE Nuremberg·V·1e40
   - OR·DE Nuremberg·V·d33d
+  - OR·FI Helsinki·V·46c0
+  - OR·DE Nuremberg·V·abf1
+  - OR·DE Nuremberg·V·cc8c
+  - OR·DE Nuremberg·V·2071
+  - OR·DE Nuremberg·V·455c
+  - OR·DE Nuremberg·V·c846
+  - OR·DE Nuremberg·V·4423
+  - OR·BG Sofia·V·a3a5
   - OR·AU Sydney·V·7586
-  - OR·JP Tokyo·V·3d24
+  - OR·DE Nuremberg·V·1e40
+  - OR·DE Nuremberg·V·6b12
+  - OR·DE Nuremberg·V·b198
+  - OR·US Secaucus·V·40a4
+  - OR·KR Incheon·V·2f4c
 - name: 🚀 节点选择
   type: select
   proxies:
