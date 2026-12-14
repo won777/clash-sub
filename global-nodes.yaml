@@ -1,16 +1,7 @@
 # 全球免費節點（FlClash / Mihomo 訂閱）
-# 生成時間：2026-11-28（VM 篩選，僅供初篩；手機實測才是終審）
-# 來源：Au1rxx/free-vpn-subscriptions、freevpnkeys、shaoyouvip、舊 us.yaml 草稿
-# 候選 609 個獨立端點 → 連通 68 個 → 深度驗證 18 個
-# ── 重要 ──
-# 1. 全部 61 個都是機房／數據中心 IP，沒有找到任何家寬（住宅寬頻）節點。
-#    免費池子裡家寬基本不存在；想要家寬只能付費買，免費的不要再找了。
-# 2. 命名：US-SS-01 這類是「已驗證」（ChatGPT 200、Gemini 200/302、實測速度）；
-#    US-SS-L01 這類（帶 L）是「僅連通」（能連上，但 AI／速度沒測過）。
-# 3. Claude 在 VM 測全是 403（Cloudflare「Just a moment」驗證頁），
-#    可能是機房 IP 被擋，也可能是 curl 指紋問題——手機真瀏覽器登入測才算數。
-# 4. 免費節點死得快，建議用「♻️ 自动选择」讓 FlClash 自動挑活的。
-# 5. ChatGPT、Gemini 在 VM 側 18 個已驗證節點全部通（200）。
+# 更新時間：2026-12-14（VM 存活檢測：61 個節點測活 47 個，刪掉 14 個死節點；手機實測才是終審）
+# 來源：2026-11-28 篩選池（Au1rxx/free-vpn-subscriptions、freevpnkeys、shaoyouvip、舊 us.yaml 草稿）
+# 全部為機房／數據中心 IP，沒有家寬節點。免費節點死得快，建議用自動選擇。
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -54,20 +45,6 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US-VLESS-01
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.89
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
 - cipher: aes-256-gcm
   name: US-SS-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -126,13 +103,6 @@ proxies:
   udp: true
   uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
 - cipher: aes-128-gcm
-  name: US-SS-06
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.243
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
   name: US-SS-07
   password: shadowsocks
   port: 443
@@ -145,14 +115,6 @@ proxies:
   port: 19999
   server: 23.150.152.38
   type: ss
-- name: US-Trojan-01
-  password: ae7eb4dwyaz25pxwgq59
-  port: 59689
-  server: 66.23.203.21
-  skip-cert-verify: true
-  sni: 66.23.203.21
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: US-VMess-04
@@ -162,13 +124,6 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-128-gcm
-  name: US-SS-09
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.160
-  type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: TH-SS-L01
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -229,20 +184,6 @@ proxies:
   sni: cdn.unlockyourfuturefindyourperfectcareer.com
   type: trojan
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: US-VLESS-L01
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.74
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
 - cipher: aes-256-gcm
   name: GB-SS-L01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -255,13 +196,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: US-SS-L02
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.236
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -285,20 +219,6 @@ proxies:
   server: 193.151.163.18
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: US-VLESS-L02
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.35
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: FR-VLESS-L01
@@ -357,13 +277,6 @@ proxies:
   server: 193.151.160.9
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: JP-SS-L01
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
-  udp: true
 - name: US-Trojan-L07
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
@@ -371,13 +284,6 @@ proxies:
   skip-cert-verify: true
   sni: api.nextjobopportunityandclaimyouridealrole.com
   type: trojan
-  udp: true
-- cipher: aes-128-gcm
-  name: JP-SS-L02
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: ZA-SS-L01
@@ -391,13 +297,6 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 79.110.54.250
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: US-SS-L07
-  password: shadowsocks
-  port: 443
-  server: 156.146.38.170
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -428,13 +327,6 @@ proxies:
   server: 173.244.56.9
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: US-SS-L11
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.244
-  type: ss
-  udp: true
 - cipher: rc4-md5
   name: US-SS-L12
   password: 14fFPrbezE3HDZzsMOr6
@@ -447,13 +339,6 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 107.151.182.197
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: JP-SS-L03
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
   type: ss
   udp: true
 - client-fingerprint: firefox
@@ -477,13 +362,6 @@ proxies:
   server: 23.251.121.242
   type: ss
   udp: true
-- name: US-VLESS-L03
-  network: tcp
-  port: 10443
-  server: 45.138.100.248
-  type: vless
-  udp: true
-  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
 - cipher: aes-256-gcm
   name: CA-SS-L01
   password: kDWvXYZoTBcGkC4
@@ -505,34 +383,24 @@ proxies:
   type: vless
   udp: true
   uuid: 719b9354-45e2-4718-8709-d965b64554db
-- cipher: chacha20-ietf-poly1305
-  name: US-SS-L15
-  password: hCCWOcIsK5wrFz4OX70rWf
-  port: 443
-  server: 216.105.168.18
-  type: ss
 proxy-groups:
 - name: 手動選擇
   type: select
-  proxies: &id001
+  proxies:
   - US-SS-01
   - US-SS-02
   - US-VMess-01
   - US-SS-03
   - US-VMess-02
-  - US-VLESS-01
   - US-SS-04
   - US-VMess-03
   - US-VLESS-02
   - IT-SS-01
   - US-SS-05
   - US-VLESS-03
-  - US-SS-06
   - US-SS-07
   - US-SS-08
-  - US-Trojan-01
   - US-VMess-04
-  - US-SS-09
   - TH-SS-L01
   - US-Trojan-L01
   - DE-Trojan-L01
@@ -541,14 +409,11 @@ proxy-groups:
   - IT-SS-L01
   - US-Trojan-L03
   - US-Trojan-L04
-  - US-VLESS-L01
   - GB-SS-L01
   - IT-SS-L02
-  - US-SS-L02
   - DE-SS-L01
   - IT-SS-L03
   - US-SS-L03
-  - US-VLESS-L02
   - FR-VLESS-L01
   - US-Trojan-L05
   - TH-SS-L02
@@ -556,26 +421,19 @@ proxy-groups:
   - GB-SS-L02
   - US-SS-L04
   - US-SS-L05
-  - JP-SS-L01
   - US-Trojan-L07
-  - JP-SS-L02
   - ZA-SS-L01
   - US-SS-L06
-  - US-SS-L07
   - US-SS-L08
   - US-SS-L09
   - IT-SS-L04
   - US-SS-L10
-  - US-SS-L11
   - US-SS-L12
   - US-SS-L13
-  - JP-SS-L03
   - CA-VLESS-L01
   - US-SS-L14
-  - US-VLESS-L03
   - CA-SS-L01
   - US-VLESS-L04
-  - US-SS-L15
 - name: 🚀 节点选择
   type: select
   proxies:
@@ -585,7 +443,54 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
-  proxies: *id001
+  proxies:
+  - US-SS-01
+  - US-SS-02
+  - US-VMess-01
+  - US-SS-03
+  - US-VMess-02
+  - US-SS-04
+  - US-VMess-03
+  - US-VLESS-02
+  - IT-SS-01
+  - US-SS-05
+  - US-VLESS-03
+  - US-SS-07
+  - US-SS-08
+  - US-VMess-04
+  - TH-SS-L01
+  - US-Trojan-L01
+  - DE-Trojan-L01
+  - US-SS-L01
+  - US-Trojan-L02
+  - IT-SS-L01
+  - US-Trojan-L03
+  - US-Trojan-L04
+  - GB-SS-L01
+  - IT-SS-L02
+  - DE-SS-L01
+  - IT-SS-L03
+  - US-SS-L03
+  - FR-VLESS-L01
+  - US-Trojan-L05
+  - TH-SS-L02
+  - US-Trojan-L06
+  - GB-SS-L02
+  - US-SS-L04
+  - US-SS-L05
+  - US-Trojan-L07
+  - ZA-SS-L01
+  - US-SS-L06
+  - US-SS-L08
+  - US-SS-L09
+  - IT-SS-L04
+  - US-SS-L10
+  - US-SS-L12
+  - US-SS-L13
+  - CA-VLESS-L01
+  - US-SS-L14
+  - CA-SS-L01
+  - US-VLESS-L04
 rules:
 - GEOIP,LAN,DIRECT
 - GEOSITE,CN,DIRECT
