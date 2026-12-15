@@ -1,5 +1,3 @@
-# Route64 鏈式代理 - 2026-12-15 修復版
-# 前置出境(僅 won 自家 Cloudflare 專線節點,私人線路) -> Route64 美國純淨 IPv6 出口
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -21,6 +19,12 @@ dns:
   nameserver:
   - 2a00:1098:2c::1
   - 2a01:4f8:c2c:123f::1
+  respect-rules: true
+  nameserver-policy:
+    geosite:cn:
+    - https://dns.alidns.com/dns-query
+  proxy-server-nameserver:
+  - https://cloudflare-dns.com/dns-query
 proxies:
 - name: 🇺🇸 Route64直連
   type: wireguard
@@ -288,4 +292,29 @@ proxy-groups:
   - 前置出境
   - DIRECT
 rules:
+- GEOIP,LAN,DIRECT
+- GEOSITE,CN,DIRECT
+- GEOIP,CN,DIRECT
 - MATCH,節點選擇
+profile:
+  store-selected: true
+  store-fake-ip: true
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
