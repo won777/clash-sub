@@ -1206,6 +1206,7 @@ proxy-groups:
   - DIRECT
 rules:
 - GEOIP,LAN,DIRECT
+- GEOSITE,CN,DIRECT
 - GEOIP,CN,DIRECT
 - MATCH,🚀 节点选择
 dns:
@@ -1222,6 +1223,34 @@ dns:
   nameserver:
   - https://cloudflare-dns.com/dns-query
   - https://dns.google/dns-query
+  respect-rules: true
+  nameserver-policy:
+    geosite:cn:
+    - https://dns.alidns.com/dns-query
+  proxy-server-nameserver:
+  - https://cloudflare-dns.com/dns-query
 unified-delay: true
 tcp-concurrent: true
 ipv6: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
