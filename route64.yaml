@@ -48,7 +48,7 @@ proxies:
   mtu: 1280
   persistent-keepalive: 25
   dialer-proxy: 前置出境
-- name: 自家優選1
+- name: Cloudflare 1
   server: 162.159.160.155
   port: 443
   type: vless
@@ -62,7 +62,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選2
+- name: Cloudflare 2
   server: 104.29.125.82
   port: 443
   type: vless
@@ -76,7 +76,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選3
+- name: Cloudflare 3
   server: 104.29.111.36
   port: 443
   type: vless
@@ -90,7 +90,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選4
+- name: Cloudflare 4
   server: 162.159.130.225
   port: 443
   type: vless
@@ -104,7 +104,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選5
+- name: Cloudflare 5
   server: 104.29.125.92
   port: 443
   type: vless
@@ -118,7 +118,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選6
+- name: Cloudflare 6
   server: 162.159.132.76
   port: 443
   type: vless
@@ -132,7 +132,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選7
+- name: Cloudflare 7
   server: 162.159.133.168
   port: 443
   type: vless
@@ -146,7 +146,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選8
+- name: Cloudflare 8
   server: 104.17.154.179
   port: 443
   type: vless
@@ -160,7 +160,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選9
+- name: Cloudflare 9
   server: 104.29.111.94
   port: 443
   type: vless
@@ -174,7 +174,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選10
+- name: Cloudflare 10
   server: 104.17.156.92
   port: 443
   type: vless
@@ -188,7 +188,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選11
+- name: Cloudflare 11
   server: 162.159.237.205
   port: 443
   type: vless
@@ -202,7 +202,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選12
+- name: Cloudflare 12
   server: 104.17.144.143
   port: 443
   type: vless
@@ -216,7 +216,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選13
+- name: Cloudflare 13
   server: 104.17.146.206
   port: 443
   type: vless
@@ -230,7 +230,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選14
+- name: Cloudflare 14
   server: 104.17.157.70
   port: 443
   type: vless
@@ -244,7 +244,7 @@ proxies:
     path: /
     headers:
       Host: wonnod1111.pages.dev
-- name: 自家優選15
+- name: Cloudflare 15
   server: 162.159.131.146
   port: 443
   type: vless
@@ -262,21 +262,21 @@ proxy-groups:
 - name: 前置出境
   type: url-test
   proxies:
-  - 自家優選1
-  - 自家優選2
-  - 自家優選3
-  - 自家優選4
-  - 自家優選5
-  - 自家優選6
-  - 自家優選7
-  - 自家優選8
-  - 自家優選9
-  - 自家優選10
-  - 自家優選11
-  - 自家優選12
-  - 自家優選13
-  - 自家優選14
-  - 自家優選15
+  - Cloudflare 1
+  - Cloudflare 2
+  - Cloudflare 3
+  - Cloudflare 4
+  - Cloudflare 5
+  - Cloudflare 6
+  - Cloudflare 7
+  - Cloudflare 8
+  - Cloudflare 9
+  - Cloudflare 10
+  - Cloudflare 11
+  - Cloudflare 12
+  - Cloudflare 13
+  - Cloudflare 14
+  - Cloudflare 15
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
