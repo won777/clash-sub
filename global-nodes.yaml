@@ -1,7 +1,3 @@
-# 全球免費節點（FlClash / Mihomo 訂閱）
-# 更新時間：2026-12-14（VM 存活檢測：61 個節點測活 47 個，刪掉 14 個死節點；手機實測才是終審）
-# 來源：2026-11-28 篩選池（Au1rxx/free-vpn-subscriptions、freevpnkeys、shaoyouvip、舊 us.yaml 草稿）
-# 全部為機房／數據中心 IP，沒有家寬節點。免費節點死得快，建議用自動選擇。
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -496,3 +492,20 @@ rules:
 - GEOSITE,CN,DIRECT
 - GEOIP,CN,DIRECT
 - MATCH,🚀 节点选择
+dns:
+  enable: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://cloudflare-dns.com/dns-query
+  - https://dns.google/dns-query
+unified-delay: true
+tcp-concurrent: true
+ipv6: true
