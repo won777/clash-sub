@@ -1,0 +1,71 @@
+# Route64 鏈式代理 - 2026-12-15
+# 前置出境(xrayvip/OpenRung) -> Route64 美國 Ashburn 純淨 IPv6 出口
+# 只有 IPv6 出口,靠 DNS64 橋接訪問 IPv4 站點;乾淨 IP 專用,非主力
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+dns:
+  enable: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - 2a00:1098:2c::1
+    - 2a01:4f8:c2c:123f::1
+proxy-providers:
+  front-xrayvip:
+    type: http
+    url: "https://raw.githubusercontent.com/won777/clash-sub/main/xrayvip.yaml"
+    path: ./providers/front-xrayvip.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+  front-openrung:
+    type: http
+    url: "https://raw.githubusercontent.com/won777/clash-sub/main/openrung.yaml"
+    path: ./providers/front-openrung.yaml
+    interval: 1200
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+proxies:
+  - name: "🇺🇸 Route64"
+    type: wireguard
+    server: 148.59.164.18
+    port: 20273
+    ip: 2a11:6c7:f25:198::2
+    ipv6: 2a11:6c7:f25:198::2
+    private-key: EKhhxBd8GcxX8T2KT0jSAUn+OqTm1hQJpg3Sa5+kJk0=
+    public-key: enE0UM50llcRFZOolYGm/PJNGSnBm1OaNrCdMB813E4=
+    allowed-ips: ["::/0"]
+    udp: true
+    mtu: 1280
+    persistent-keepalive: 25
+    dialer-proxy: "前置出境"
+proxy-groups:
+  - name: "前置出境"
+    type: url-test
+    use:
+      - front-xrayvip
+      - front-openrung
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 100
+  - name: "節點選擇"
+    type: select
+    proxies: ["🇺🇸 Route64", "前置出境", DIRECT]
+rules:
+  - MATCH,節點選擇
