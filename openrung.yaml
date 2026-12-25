@@ -287,7 +287,7 @@ proxies:
 proxy-groups:
 - name: 手動選擇
   type: select
-  proxies: &id001
+  proxies:
   - OR·DE Nuremberg·V·63eb
   - OR·AT Vienna·V·1704
   - OR·DE Nuremberg·V·b198
@@ -312,12 +312,6 @@ proxy-groups:
   type: select
   proxies:
   - 手動選擇
-  - ♻️ 自动选择
-- name: ♻️ 自动选择
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  proxies: *id001
 rules:
 - GEOIP,LAN,DIRECT
 - GEOSITE,CN,DIRECT
