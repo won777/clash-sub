@@ -733,7 +733,7 @@ proxies:
 proxy-groups:
 - name: 手动选择
   type: select
-  proxies: &id001
+  proxies:
   - US-001
   - US-002
   - US-003
@@ -807,12 +807,6 @@ proxy-groups:
   type: select
   proxies:
   - 手动选择
-  - ♻️ 自动选择
-- name: ♻️ 自动选择
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  proxies: *id001
 rules:
 - GEOIP,LAN,DIRECT
 - GEOSITE,CN,DIRECT
