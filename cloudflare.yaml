@@ -240,31 +240,9 @@ proxies:
     headers:
       Host: wonnod1111.pages.dev
 proxy-groups:
-- name: Cloudflare
-  type: url-test
-  proxies:
-  - Cloudflare 1
-  - Cloudflare 2
-  - Cloudflare 3
-  - Cloudflare 4
-  - Cloudflare 5
-  - Cloudflare 6
-  - Cloudflare 7
-  - Cloudflare 8
-  - Cloudflare 9
-  - Cloudflare 10
-  - Cloudflare 11
-  - Cloudflare 12
-  - Cloudflare 13
-  - Cloudflare 14
-  - Cloudflare 15
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
 - name: 節點選擇
   type: select
   proxies:
-  - Cloudflare
   - Cloudflare 1
   - Cloudflare 2
   - Cloudflare 3
