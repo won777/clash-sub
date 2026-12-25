@@ -267,7 +267,7 @@ proxies:
       Host: wonnod1111.pages.dev
 proxy-groups:
 - name: 前置出境
-  type: url-test
+  type: select
   proxies:
   - Cloudflare 1
   - Cloudflare 2
@@ -284,15 +284,12 @@ proxy-groups:
   - Cloudflare 13
   - Cloudflare 14
   - Cloudflare 15
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 100
 - name: 節點選擇
   type: select
   proxies:
-  - 🇺🇸 Route64直連
   - 🇺🇸 Route64
   - 前置出境
+  - 🇺🇸 Route64直連
   - DIRECT
 rules:
 - GEOIP,LAN,DIRECT
